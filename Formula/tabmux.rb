@@ -1,7 +1,6 @@
 class Tabmux < Formula
   desc "Save and restore terminal tabs, split panes, and coding-agent sessions"
   homepage "https://github.com/moaazsidat/tabmux"
-  version "0.2.0"
   license "MIT"
 
   on_macos do
